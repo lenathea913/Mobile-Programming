@@ -1,0 +1,1 @@
+{"firestore":{"rules":"firestore.rules"},"emulators":{"auth":{"host":"127.0.0.1","port":9099},"firestore":{"host":"127.0.0.1","port":8080},"ui":{"enabled":true,"host":"127.0.0.1","port":4000},"singleProjectMode":true},"flutter":{"platforms":{"dart":{"lib/firebase_options.dart":{"projectId":"lkm12-20799","configurations":{"web":"1:615053586171:web:5c38b71960f7baff1a4a5e"}}}}}}

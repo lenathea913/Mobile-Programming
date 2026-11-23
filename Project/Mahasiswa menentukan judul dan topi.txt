@@ -1,0 +1,122 @@
+Mahasiswa menentukan judul dan topik aplikasi mobile yang akan dikembangkan. Topik harus memiliki permasalahan yang jelas dan menawarkan solusi yang dapat diwujudkan melalui aplikasi mobile.
+
+Pada tahap ini mahasiswa melakukan identifikasi masalah, menentukan sasaran pengguna, menganalisis kebutuhan pengguna, serta menentukan fungsi utama aplikasi.
+
+Luaran Tahap 1:
+
+-Judul aplikasi.
+
+-Latar belakang dan permasalahan.
+
+-Tujuan pengembangan aplikasi.
+
+-Identifikasi pengguna aplikasi.
+
+-Daftar kebutuhan fungsional dan nonfungsional.
+
+-Daftar fitur utama aplikasi.
+
+-Deskripsi singkat solusi yang ditawarkan.
+
+Tahap 2. Perancangan Sistem dan Antarmuka
+Berdasarkan hasil analisis kebutuhan, mahasiswa membuat rancangan aplikasi sebelum melakukan implementasi menggunakan Flutter. Perancangan harus menggambarkan alur penggunaan aplikasi, struktur data, navigasi, serta rancangan antarmuka setiap halaman.
+
+Mahasiswa perlu memperhatikan prinsip kemudahan penggunaan, konsistensi tampilan, keterbacaan, dan kesesuaian desain dengan karakteristik pengguna.
+
+Luaran Tahap 2:
+
+-Diagram alur aplikasi.
+
+-Kasus penggunaan (use case) atau skenario pengguna.
+
+-Struktur navigasi aplikasi.
+
+-Rancangan basis data atau model data jika diperlukan.
+
+-Sketsa awal (wireframe).
+
+-Purwarupa antarmuka.
+
+-Rancangan halaman utama dan halaman pendukung.
+
+Tahap 3. Implementasi Aplikasi dengan Flutter
+Mahasiswa mulai mengimplementasikan rancangan menjadi aplikasi menggunakan Dart dan Flutter. Implementasi dilakukan secara terstruktur dengan memisahkan komponen antarmuka, logika aplikasi, pengelolaan data, dan layanan yang digunakan.
+
+Aplikasi minimal harus menunjukkan penggunaan komponen Flutter, navigasi antarhalaman, pengelolaan masukan pengguna, pengelolaan data, serta fitur utama sesuai judul proyek. Mahasiswa dapat menggunakan basis data lokal, Firebase, REST API, atau layanan lain sesuai kebutuhan aplikasi.
+
+Luaran Tahap 3:
+
+-Proyek Flutter yang dapat dijalankan.
+
+-Implementasi antarmuka aplikasi.
+
+-Navigasi antarhalaman.
+
+-Implementasi fungsi utama.
+
+-Pengelolaan data aplikasi.
+
+-Validasi masukan pengguna.
+
+-Dokumentasi perkembangan aplikasi.
+
+-Kode sumber pada repositori Git.
+
+Target tahap ini adalah tersedianya Minimum Viable Product (MVP) yang sudah dapat menjalankan fungsi utama aplikasi.
+
+Tahap 4. Integrasi, Pengujian, dan Penyempurnaan
+Mahasiswa melakukan integrasi seluruh fitur dan menguji aplikasi untuk memastikan bahwa setiap fungsi berjalan sesuai kebutuhan yang telah ditetapkan pada Tahap 1.
+
+Pengujian dilakukan terhadap fungsi, navigasi, masukan pengguna, pengelolaan data, tampilan, dan kondisi kesalahan. Setiap masalah yang ditemukan harus didokumentasikan dan diperbaiki.
+
+Mahasiswa juga melakukan pengujian kepada beberapa calon pengguna untuk memperoleh umpan balik mengenai kemudahan penggunaan aplikasi.
+
+Luaran Tahap 4:
+
+-Aplikasi versi lengkap.
+
+-Skenario dan kasus pengujian.
+
+-Tabel hasil pengujian.
+
+-Daftar kesalahan yang ditemukan.
+
+-Dokumentasi perbaikan.
+
+-Hasil pengujian pengguna.
+
+-Penyempurnaan antarmuka dan pengalaman pengguna.
+
+-APK versi kandidat akhir.
+
+Tahap 5. Finalisasi, Dokumentasi, dan Presentasi Proyek
+Pada tahap terakhir mahasiswa menyelesaikan seluruh fungsi aplikasi dan memastikan aplikasi dapat digunakan sesuai tujuan awal proyek. Mahasiswa kemudian menyusun dokumentasi proyek dan mempersiapkan demonstrasi aplikasi.
+
+Presentasi harus memperlihatkan hubungan yang jelas antara masalah, kebutuhan pengguna, rancangan solusi, implementasi Flutter, hasil pengujian, dan aplikasi akhir.
+
+Luaran Tahap 5:
+
+-Aplikasi final yang dapat dijalankan.
+
+-File APK aplikasi.
+
+-Kode sumber lengkap.
+
+-Tautan repositori Git.
+
+-Dokumentasi teknis aplikasi.
+
+-Laporan Proyek Akhir.
+
+-Video demonstrasi aplikasi.
+
+-Bahan presentasi.
+
+-Demonstrasi aplikasi secara langsung.
+
+Ketentuan Akhir
+Proyek yang dikembangkan harus merupakan hasil pekerjaan mahasiswa dan sesuai dengan judul yang telah disetujui. Penggunaan pustaka, API, kode sumber terbuka, kecerdasan artifisial, atau sumber eksternal diperbolehkan sepanjang dicantumkan secara transparan dan mahasiswa mampu menjelaskan kode serta teknologi yang digunakan.
+
+Penilaian tidak hanya didasarkan pada banyaknya fitur. Penilaian mempertimbangkan ketepatan identifikasi masalah, kualitas rancangan, penerapan konsep Mobile Programming, kualitas implementasi Flutter, keberfungsian aplikasi, kualitas pengujian, dokumentasi, kreativitas solusi, dan kemampuan mahasiswa menjelaskan hasil pekerjaannya.
+
+Setiap tahap merupakan bagian dari penilaian Proyek Akhir. Mahasiswa wajib menunjukkan perkembangan proyek pada setiap tahapan. Proyek yang hanya dikerjakan pada akhir periode tanpa menunjukkan proses pengembangan pada Tahap 1 sampai Tahap 5 tidak dianggap memenuhi keseluruhan proses Proyek Akhir.
