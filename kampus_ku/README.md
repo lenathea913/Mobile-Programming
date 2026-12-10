@@ -2,7 +2,7 @@
 
 Aplikasi sistem informasi akademik cross-platform untuk mahasiswa, dibangun dengan **Flutter**
 
-**Judul:** Prototipe Sistem Akademik Kampus Flutter dengan Arsitektur Offline-First dan Evaluasi Konsistensi Sinkronisasi
+**Judul:** Implementasi Pendekatan Cross-Platform Menggunakan Flutter untuk Prototipe Sistem Akademik Kampus
 
 ## Fitur
 
@@ -23,7 +23,15 @@ flutter pub get
 flutter run          # perangkat/emulator terdeteksi
 ```
 
-Kredensial mode prototipe (tanpa server): NIM `240605110150`, sandi `kampusku123`.
+Mode prototipe (tanpa server) punya beberapa akun mahasiswa, masing-masing dengan jadwal, KRS, nilai, dan presensi sendiri. Data akun ada di `lib/data/akun_mahasiswa.dart`; ketuk salah satu akun di layar login untuk mengisi form otomatis.
+
+| NIM | Sandi | Nama | Program Studi | Isi |
+|---|---|---|---|---|
+| `00000000` | `demo12345` | Mahasiswa Demo | Teknik Informatika | Semua mata kuliah semester 5, KRS kosong (akun uji anonim) |
+| `23181001` | `rizky12345` | Rizky Pratama | Sistem Informasi | 5 mata kuliah (13 SKS), KRS sudah terisi |
+| `23181002` | `nadia12345` | Nadia Rahmawati | Teknik Informatika | 6 mata kuliah (18 SKS), KRS sudah terisi |
+
+Nama dan NIM di atas adalah data fiktif untuk prototipe, bukan mahasiswa sungguhan. KRS tiap akun disimpan terpisah (`krs_terpilih_v1_<NIM>`), jadi pilihan satu mahasiswa tidak menimpa yang lain.
 
 ### Membangun APK
 
